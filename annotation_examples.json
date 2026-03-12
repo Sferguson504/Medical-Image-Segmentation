@@ -1,0 +1,14 @@
+[
+  {
+    "text": "The service was excellent and fast.",
+    "label": "Positive"
+  },
+  {
+    "text": "The product arrived damaged.",
+    "label": "Negative"
+  },
+  {
+    "text": "Delivery was okay but slower than expected.",
+    "label": "Neutral"
+  }
+]
